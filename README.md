@@ -234,9 +234,6 @@ These characteristics are important in **automation systems where incorrect clas
 
 ---
 
-# License
-
-MIT License
 
 ---
 
